@@ -1,0 +1,13 @@
+[project]
+name = "codex-videoedit"
+version = "0.1.0"
+description = "Codex-native builder reels planning and local FFmpeg assembly workflow."
+requires-python = ">=3.10"
+authors = [{ name = "Sanginn Lee" }]
+license = { text = "MIT" }
+
+[project.scripts]
+reels-studio = "reels_studio.cli:main"
+
+[tool.setuptools]
+packages = ["reels_studio"]

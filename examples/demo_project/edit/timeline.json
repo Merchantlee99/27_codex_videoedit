@@ -1,0 +1,58 @@
+{
+  "version": "0.1",
+  "source_video": "assets/source-video/source.mp4",
+  "captions": "edit/captions.ass",
+  "output": "renders/draft_reel.mp4",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "source_audio_volume": 0.18,
+    "fit": "scale_crop_center"
+  },
+  "audio": {
+    "voice_volume": 1.0,
+    "limiter": true
+  },
+  "events": [
+    {
+      "id": "001",
+      "start": 0.2,
+      "duration": 1.4,
+      "caption": "여러분 저 됐어요",
+      "voice": "voice/stems/001_hook_panic.m4a",
+      "speaker": "me",
+      "backend": "manual",
+      "emotion": "panic",
+      "delivery": "fast",
+      "notes": "urgent opening",
+      "visual": "source-video"
+    },
+    {
+      "id": "002",
+      "start": 1.68,
+      "duration": 2.8,
+      "caption": "문제는 포맷이 아니라 대사랑 감정이 먼저였어요",
+      "voice": "voice/stems/002_reveal_whisper.m4a",
+      "speaker": "me",
+      "backend": "manual",
+      "emotion": "whisper",
+      "delivery": "slow",
+      "notes": "quiet reveal",
+      "visual": "source-video"
+    },
+    {
+      "id": "003",
+      "start": 4.56,
+      "duration": 3.6,
+      "caption": "그래서 GO 전에는 기획만 하고 GO 이후에만 로컬 영상 조립으로 넘깁니다",
+      "voice": "voice/stems/003_fix_deadpan.m4a",
+      "speaker": "me",
+      "backend": "manual",
+      "emotion": "deadpan",
+      "delivery": "medium",
+      "notes": "calm resolution",
+      "visual": "source-video"
+    }
+  ]
+}

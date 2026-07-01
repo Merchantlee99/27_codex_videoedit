@@ -1,0 +1,71 @@
+{
+  "version": "0.1",
+  "id": "pain-to-proof",
+  "source": {
+    "title": "Synthetic founder pain to working demo reference",
+    "url": "",
+    "platform": "synthetic",
+    "creator": "",
+    "observed_date": "2026-07-01",
+    "access": "public-safe synthetic example"
+  },
+  "archetype": "pain-to-proof",
+  "fit_for_builder_channel": "high",
+  "first_frame": {
+    "visual_promise": "A broken workflow next to the working tool result",
+    "text_overlay": "I thought this would take 10 minutes",
+    "proof_signal": "Real UI or terminal output is visible immediately"
+  },
+  "hook": {
+    "spoken_or_implied": "This tiny inconvenience exposed the real problem.",
+    "why_it_stops": "The viewer sees a familiar pain and a concrete proof object at the same time.",
+    "risk_if_copied": "It becomes generic if the pain is not tied to a real build artifact."
+  },
+  "structure": [
+    {
+      "time_range": "0.0-2.0",
+      "beat": "hook",
+      "intent": "Create recognition and tension",
+      "visual": "Broken manual flow",
+      "caption_role": "Name the pain in one short phrase",
+      "voice_energy": "urgent, slightly embarrassed"
+    },
+    {
+      "time_range": "2.0-8.0",
+      "beat": "build",
+      "intent": "Show that the creator actually built a fix",
+      "visual": "Code, command output, UI state change",
+      "caption_role": "Compress the technical move",
+      "voice_energy": "focused"
+    },
+    {
+      "time_range": "8.0-end",
+      "beat": "proof",
+      "intent": "Show the working result before explaining too much",
+      "visual": "Before and after result",
+      "caption_role": "Make the takeaway saveable",
+      "voice_energy": "relieved, confident"
+    }
+  ],
+  "edit": {
+    "cut_density": "Fast first three cuts, calmer proof section",
+    "caption_density": "Large caption for hook, smaller proof labels afterward",
+    "sound_design": "Low background pulse; voice stays primary",
+    "transitions": "Hard cuts between failed state and working state",
+    "thumbnail_logic": "Put the broken thing and working proof in one frame"
+  },
+  "transferable_decisions": [
+    "Show proof before explanation",
+    "Keep the pain small and specific",
+    "Let the emotional turn happen when the working result appears"
+  ],
+  "do_not_copy": [
+    "Do not reuse another creator's exact story or punchline",
+    "Do not claim a result that is not visible on screen"
+  ],
+  "adaptation_for_builder_channel": [
+    "Use this for Codex/automation/debugging stories where a real artifact exists",
+    "Start with the moment the tool failed, not with a long project intro"
+  ],
+  "notes": "Best fit for personal builder logs and portfolio proof."
+}

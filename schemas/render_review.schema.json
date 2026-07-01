@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Merchantlee99/27_codex_videoedit/schemas/render_review.schema.json",
+  "title": "Render Review",
+  "type": "object",
+  "required": ["version", "status", "criteria"],
+  "properties": {
+    "version": { "type": "string" },
+    "generated_at": { "type": "string" },
+    "status": { "type": "string" },
+    "average_score": { "type": "number" },
+    "render": { "type": "string" },
+    "render_duration": { "type": ["number", "null"] },
+    "criteria": {
+      "type": "array",
+      "items": { "type": "object" }
+    },
+    "next_actions": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  },
+  "additionalProperties": true
+}

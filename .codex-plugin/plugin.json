@@ -1,0 +1,45 @@
+{
+  "name": "codex-videoedit",
+  "version": "0.1.0+codex.20260701063817",
+  "description": "Codex-native reference analysis, source media analysis, cut approval, preproduction, review, and local rendering workflow for builder reels using transcripts, voice stems, timelines, captions, visual semantics, and FFmpeg.",
+  "author": {
+    "name": "Sanginn Lee",
+    "url": "https://github.com/Merchantlee99"
+  },
+  "homepage": "https://github.com/Merchantlee99/27_codex_videoedit",
+  "repository": "https://github.com/Merchantlee99/27_codex_videoedit",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "video-editing",
+    "reels",
+    "builder-log",
+    "reference-analysis",
+    "media-analysis",
+    "ffmpeg"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex VideoEdit",
+    "shortDescription": "Plan and assemble builder reels with voice stems.",
+    "longDescription": "Builder Reels Studio is a local-first Codex plugin for planning builder/dev reels before rendering. It analyzes reference DNA, creates or imports transcripts, preserves word timestamps, detects audio pauses and scene boundaries, maps speech performance signals, samples frames for visual semantics, proposes and approves cut points, helps write scripts, directs voice takes, reviews hook/proof/edit readiness, creates editable timelines, generates ASS captions, and assembles local MP4 drafts with FFmpeg while keeping private media assets out of the public repo.",
+    "developerName": "Sanginn Lee",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write",
+      "Analyze"
+    ],
+    "defaultPrompt": [
+      "Plan a builder reel from my rough notes.",
+      "Analyze this reel reference into builder-channel DNA.",
+      "Analyze this source video and suggest cut points.",
+      "Create performance and visual semantics for this reel.",
+      "Approve useful cut suggestions and apply them to the timeline.",
+      "Review my reel plan before I record voice stems.",
+      "Make a voice plan for these lines.",
+      "Build a timeline from my voice stems."
+    ],
+    "brandColor": "#111827"
+  }
+}

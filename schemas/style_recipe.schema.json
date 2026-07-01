@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Merchantlee99/27_codex_videoedit/schemas/style_recipe.schema.json",
+  "title": "Style Recipe",
+  "type": "object",
+  "required": ["version", "primary_archetype", "rules"],
+  "properties": {
+    "version": { "type": "string" },
+    "generated_at": { "type": "string" },
+    "references": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "primary_archetype": { "type": "string" },
+    "rules": { "type": "object" },
+    "transferable_decisions": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "do_not_copy": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  },
+  "additionalProperties": true
+}

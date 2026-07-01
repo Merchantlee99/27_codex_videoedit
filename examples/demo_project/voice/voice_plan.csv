@@ -1,0 +1,4 @@
+id,text,speaker,backend,emotion,delivery,target_sec,filename,notes
+001,"여러분 저 됐어요",me,manual,panic,fast,1.4,001_hook_panic.m4a,"urgent opening"
+002,"문제는 포맷이 아니라 대사랑 감정이 먼저였어요",me,manual,whisper,slow,2.8,002_reveal_whisper.m4a,"quiet reveal"
+003,"그래서 GO 전에는 기획만 하고 GO 이후에만 로컬 영상 조립으로 넘깁니다",me,manual,deadpan,medium,3.6,003_fix_deadpan.m4a,"calm resolution"

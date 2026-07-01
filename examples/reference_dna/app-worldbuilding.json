@@ -1,0 +1,71 @@
+{
+  "version": "0.1",
+  "id": "app-worldbuilding",
+  "source": {
+    "title": "Synthetic app worldbuilding launch reference",
+    "url": "",
+    "platform": "synthetic",
+    "creator": "",
+    "observed_date": "2026-07-01",
+    "access": "public-safe synthetic example"
+  },
+  "archetype": "app-worldbuilding",
+  "fit_for_builder_channel": "medium",
+  "first_frame": {
+    "visual_promise": "The app transforms a normal routine into a new game-like frame",
+    "text_overlay": "What if this boring task felt like progress?",
+    "proof_signal": "Product screen shows the new metaphor immediately"
+  },
+  "hook": {
+    "spoken_or_implied": "A daily habit got reframed as something worth returning to.",
+    "why_it_stops": "The viewer recognizes the routine but sees a more emotional product lens.",
+    "risk_if_copied": "It becomes too soft for a builder channel if there is no build evidence."
+  },
+  "structure": [
+    {
+      "time_range": "0.0-2.0",
+      "beat": "world promise",
+      "intent": "Show the new emotional frame",
+      "visual": "Product state over a real-world routine",
+      "caption_role": "Name the transformation",
+      "voice_energy": "curious"
+    },
+    {
+      "time_range": "2.0-8.0",
+      "beat": "mechanic",
+      "intent": "Explain how the app behavior creates the feeling",
+      "visual": "Feature interaction and feedback loop",
+      "caption_role": "Label mechanic and reward",
+      "voice_energy": "warm, precise"
+    },
+    {
+      "time_range": "8.0-end",
+      "beat": "builder note",
+      "intent": "Connect emotional UX to implementation choice",
+      "visual": "Design decision, state model, or prototype timeline",
+      "caption_role": "Make the design/build insight portable",
+      "voice_energy": "reflective"
+    }
+  ],
+  "edit": {
+    "cut_density": "Moderate; allow product state to be readable",
+    "caption_density": "Short emotional hook, then functional labels",
+    "sound_design": "Soft but not sentimental",
+    "transitions": "Match cuts between real routine and app state",
+    "thumbnail_logic": "Routine object plus product screen in one readable frame"
+  },
+  "transferable_decisions": [
+    "Translate a mundane behavior into a product metaphor",
+    "Show the app's feedback loop as the emotional proof",
+    "Close with the builder insight behind the product decision"
+  ],
+  "do_not_copy": [
+    "Do not make it a pure brand ad",
+    "Do not hide the product screen behind abstract lifestyle footage"
+  ],
+  "adaptation_for_builder_channel": [
+    "Use when showing why a UX choice, game loop, or retention mechanic exists",
+    "Add one implementation shot so the reel still supports builder identity"
+  ],
+  "notes": "Useful when the user's work needs emotional framing, but should be balanced with proof."
+}

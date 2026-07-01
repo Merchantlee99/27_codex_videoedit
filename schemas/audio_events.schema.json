@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Merchantlee99/27_codex_videoedit/schemas/audio_events.schema.json",
+  "title": "Audio Events",
+  "type": "object",
+  "required": ["version", "source", "duration", "silences", "speech_segments", "cut_candidates"],
+  "properties": {
+    "version": { "type": "string" },
+    "source": { "type": "string" },
+    "duration": { "type": "number", "minimum": 0 },
+    "generated_at": { "type": "string" },
+    "silences": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["start", "end", "duration"],
+        "properties": {
+          "start": { "type": "number", "minimum": 0 },
+          "end": { "type": "number", "minimum": 0 },
+          "duration": { "type": "number", "minimum": 0 }
+        },
+        "additionalProperties": false
+      }
+    },
+    "speech_segments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["start", "end", "duration", "text", "chars_per_sec"],
+        "properties": {
+          "id": { "type": "string" },
+          "start": { "type": "number", "minimum": 0 },
+          "end": { "type": "number", "minimum": 0 },
+          "duration": { "type": "number", "minimum": 0 },
+          "text": { "type": "string" },
+          "chars_per_sec": { "type": "number", "minimum": 0 }
+        },
+        "additionalProperties": false
+      }
+    },
+    "cut_candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["time", "reason", "score", "evidence"],
+        "properties": {
+          "time": { "type": "number", "minimum": 0 },
+          "reason": { "type": "string" },
+          "score": { "type": "number", "minimum": 0, "maximum": 1 },
+          "evidence": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

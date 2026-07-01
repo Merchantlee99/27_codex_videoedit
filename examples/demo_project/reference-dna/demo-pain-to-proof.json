@@ -1,0 +1,69 @@
+{
+  "version": "0.1",
+  "id": "demo-pain-to-proof",
+  "source": {
+    "title": "Synthetic builder reel reference",
+    "url": "",
+    "platform": "synthetic",
+    "creator": "",
+    "observed_date": "2026-07-01",
+    "access": "public-safe synthetic example"
+  },
+  "archetype": "pain-to-proof",
+  "fit_for_builder_channel": "high",
+  "first_frame": {
+    "visual_promise": "A failed manual workflow beside the working automation",
+    "text_overlay": "I thought this was a simple fix",
+    "proof_signal": "The working output is visible immediately"
+  },
+  "hook": {
+    "spoken_or_implied": "This looked simple until the real failure showed up.",
+    "why_it_stops": "It starts with a concrete builder problem and visible proof.",
+    "risk_if_copied": "It becomes fake if the source footage does not show the real failure."
+  },
+  "structure": [
+    {
+      "time_range": "0.0-2.0",
+      "beat": "hook",
+      "intent": "Show pain and promise at once",
+      "visual": "Broken workflow",
+      "caption_role": "Name the problem",
+      "voice_energy": "urgent"
+    },
+    {
+      "time_range": "2.0-7.0",
+      "beat": "turn",
+      "intent": "Reveal the real constraint",
+      "visual": "Code or terminal output",
+      "caption_role": "Compress the insight",
+      "voice_energy": "lower, more serious"
+    },
+    {
+      "time_range": "7.0-end",
+      "beat": "proof",
+      "intent": "Show the working result",
+      "visual": "Before and after",
+      "caption_role": "Make the takeaway saveable",
+      "voice_energy": "relieved"
+    }
+  ],
+  "edit": {
+    "cut_density": "Fast hook, slower proof",
+    "caption_density": "Large hook caption, short proof labels",
+    "sound_design": "Voice-first with low background audio",
+    "transitions": "Hard cuts on state changes",
+    "thumbnail_logic": "Broken state plus working output"
+  },
+  "transferable_decisions": [
+    "Show proof before explanation",
+    "Tie the hook to a real build artifact"
+  ],
+  "do_not_copy": [
+    "Do not copy another creator's exact line or audio",
+    "Do not exaggerate results not shown on screen"
+  ],
+  "adaptation_for_builder_channel": [
+    "Use the user's own failed attempt and final working demo"
+  ],
+  "notes": "Demo project reference for the planning loop."
+}

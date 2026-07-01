@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Voice Plan CSV Row",
+  "type": "object",
+  "required": [
+    "id",
+    "text",
+    "speaker",
+    "backend",
+    "emotion",
+    "delivery",
+    "target_sec",
+    "filename"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Stable line id such as 001."
+    },
+    "text": {
+      "type": "string",
+      "description": "Line to record or generate."
+    },
+    "speaker": {
+      "type": "string",
+      "description": "Voice identity, e.g. me, me_clone, adam, narrator."
+    },
+    "backend": {
+      "type": "string",
+      "description": "manual, elevenlabs, openai-tts, local-tts, capcut, or another approved backend."
+    },
+    "emotion": {
+      "type": "string",
+      "description": "panic, normal, whisper, angry, deadpan, relief, etc."
+    },
+    "delivery": {
+      "type": "string",
+      "description": "fast, medium, slow, clipped, whispered, etc."
+    },
+    "target_sec": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "filename": {
+      "type": "string",
+      "description": "Expected local stem filename under voice/stems/."
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

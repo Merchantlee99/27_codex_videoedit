@@ -1,0 +1,15 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,78,&H00FFFFFF,&H000000FF,&H00111111,&H99000000,-1,0,0,0,100,100,0,0,1,5,2,2,72,72,220,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.20,0:00:01.60,Default,,0,0,0,,여러분 저 됐어요
+Dialogue: 0,0:00:01.68,0:00:04.48,Default,,0,0,0,,문제는 포맷이 아니라 대사랑 감정이 먼저였어요
+Dialogue: 0,0:00:04.56,0:00:08.16,Default,,0,0,0,,그래서 GO 전에는 기획만 하고 GO 이후에만 로컬 영상 조립으로 넘깁니다

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reference DNA"
+  short_description: "Extract reusable decisions from short-form video references."
+  default_prompt: "Analyze this reel reference into reusable builder-channel decisions."

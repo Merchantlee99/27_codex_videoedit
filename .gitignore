@@ -1,0 +1,33 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+.env
+
+# Local creative workspaces and private media
+work/
+assets/source-video/*
+assets/screenshots/*
+voice/stems/*
+renders/*
+
+# Keep placeholder directories in examples if needed
+!examples/**/.gitkeep
+
+# Raw or generated media should not be committed to this public plugin repo
+*.mp4
+*.mov
+*.m4v
+*.mkv
+*.webm
+*.m4a
+*.wav
+*.mp3
+*.aac
+*.aiff
+
+# Local OS/editor files
+.DS_Store

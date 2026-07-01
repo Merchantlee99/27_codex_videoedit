@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Merchantlee99/27_codex_videoedit/schemas/performance_map.schema.json",
+  "title": "Performance Map",
+  "type": "object",
+  "required": ["version", "segments"],
+  "properties": {
+    "version": { "type": "string" },
+    "source": { "type": "string" },
+    "transcript": { "type": "string" },
+    "generated_at": { "type": "string" },
+    "segments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "start", "end", "duration", "text", "speech_rate", "energy", "pause_after", "edit_tags"],
+        "properties": {
+          "id": { "type": "string" },
+          "start": { "type": "number", "minimum": 0 },
+          "end": { "type": "number", "minimum": 0 },
+          "duration": { "type": "number", "minimum": 0 },
+          "text": { "type": "string" },
+          "chars_per_sec": { "type": "number", "minimum": 0 },
+          "speech_rate": { "type": "string" },
+          "rms_dbfs": { "type": ["number", "null"] },
+          "energy": { "type": "string" },
+          "pause_after": { "type": "number", "minimum": 0 },
+          "edit_tags": {
+            "type": "array",
+            "items": { "type": "string" }
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "notes": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  },
+  "additionalProperties": true
+}

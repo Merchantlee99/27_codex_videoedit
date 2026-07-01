@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Merchantlee99/27_codex_videoedit/schemas/reel_review.schema.json",
+  "title": "Reel Review Report",
+  "type": "object",
+  "required": [
+    "version",
+    "project",
+    "generated_at",
+    "status",
+    "average_score",
+    "criteria",
+    "blockers",
+    "next_actions"
+  ],
+  "properties": {
+    "version": { "type": "string" },
+    "project": { "type": "string" },
+    "generated_at": { "type": "string" },
+    "status": {
+      "type": "string",
+      "enum": ["needs-revision", "ready-for-recording"]
+    },
+    "average_score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 5
+    },
+    "criteria": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "score", "evidence", "action"],
+        "properties": {
+          "name": {
+            "type": "string",
+            "enum": [
+              "hook",
+              "flow",
+              "value",
+              "trend",
+              "proof",
+              "originality",
+              "voice_performance",
+              "edit_feasibility",
+              "builder_identity_fit"
+            ]
+          },
+          "score": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 5
+          },
+          "evidence": { "type": "string" },
+          "action": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "blockers": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "next_actions": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  },
+  "additionalProperties": false
+}

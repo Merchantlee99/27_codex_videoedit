@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Merchantlee99/27_codex_videoedit/schemas/scene_map.schema.json",
+  "title": "Scene Map",
+  "type": "object",
+  "required": ["version", "duration", "scenes"],
+  "properties": {
+    "version": { "type": "string" },
+    "source": { "type": "string" },
+    "generated_at": { "type": "string" },
+    "duration": { "type": "number", "minimum": 0 },
+    "detector": { "type": "object" },
+    "cut_points": {
+      "type": "array",
+      "items": { "type": "number", "minimum": 0 }
+    },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["index", "start", "end", "duration"],
+        "properties": {
+          "index": { "type": "integer", "minimum": 1 },
+          "start": { "type": "number", "minimum": 0 },
+          "end": { "type": "number", "minimum": 0 },
+          "duration": { "type": "number", "minimum": 0 }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

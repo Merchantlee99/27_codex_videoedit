@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Merchantlee99/27_codex_videoedit/schemas/reference_analysis.schema.json",
+  "title": "Reference DNA Analysis",
+  "type": "object",
+  "required": [
+    "version",
+    "id",
+    "source",
+    "archetype",
+    "first_frame",
+    "hook",
+    "structure",
+    "edit",
+    "transferable_decisions",
+    "do_not_copy",
+    "adaptation_for_builder_channel"
+  ],
+  "properties": {
+    "version": { "type": "string" },
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+    "source": {
+      "type": "object",
+      "required": ["title", "platform", "observed_date", "access"],
+      "properties": {
+        "title": { "type": "string" },
+        "url": { "type": "string" },
+        "platform": { "type": "string" },
+        "creator": { "type": "string" },
+        "observed_date": { "type": "string" },
+        "access": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "archetype": {
+      "type": "string",
+      "enum": [
+        "pain-to-proof",
+        "build-breakdown",
+        "app-worldbuilding",
+        "lead-magnet",
+        "roadmap-save",
+        "maker-process",
+        "other"
+      ]
+    },
+    "fit_for_builder_channel": {
+      "type": "string",
+      "enum": ["high", "medium", "low", "unrated"]
+    },
+    "first_frame": {
+      "type": "object",
+      "required": ["visual_promise", "text_overlay", "proof_signal"],
+      "properties": {
+        "visual_promise": { "type": "string" },
+        "text_overlay": { "type": "string" },
+        "proof_signal": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "hook": {
+      "type": "object",
+      "required": ["spoken_or_implied", "why_it_stops", "risk_if_copied"],
+      "properties": {
+        "spoken_or_implied": { "type": "string" },
+        "why_it_stops": { "type": "string" },
+        "risk_if_copied": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "structure": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["time_range", "beat", "intent", "visual", "caption_role", "voice_energy"],
+        "properties": {
+          "time_range": { "type": "string" },
+          "beat": { "type": "string" },
+          "intent": { "type": "string" },
+          "visual": { "type": "string" },
+          "caption_role": { "type": "string" },
+          "voice_energy": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "edit": {
+      "type": "object",
+      "required": ["cut_density", "caption_density", "sound_design", "transitions", "thumbnail_logic"],
+      "properties": {
+        "cut_density": { "type": "string" },
+        "caption_density": { "type": "string" },
+        "sound_design": { "type": "string" },
+        "transitions": { "type": "string" },
+        "thumbnail_logic": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "transferable_decisions": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "do_not_copy": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "adaptation_for_builder_channel": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "notes": { "type": "string" }
+  },
+  "additionalProperties": false
+}

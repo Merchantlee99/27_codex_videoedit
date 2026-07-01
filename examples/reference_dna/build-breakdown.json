@@ -1,0 +1,71 @@
+{
+  "version": "0.1",
+  "id": "build-breakdown",
+  "source": {
+    "title": "Synthetic AI tool build breakdown reference",
+    "url": "",
+    "platform": "synthetic",
+    "creator": "",
+    "observed_date": "2026-07-01",
+    "access": "public-safe synthetic example"
+  },
+  "archetype": "build-breakdown",
+  "fit_for_builder_channel": "high",
+  "first_frame": {
+    "visual_promise": "A known product behavior recreated in a small local prototype",
+    "text_overlay": "I rebuilt the useful part, not the whole app",
+    "proof_signal": "The prototype is already running on screen"
+  },
+  "hook": {
+    "spoken_or_implied": "The viral demo was cool, but it skipped the actual build path.",
+    "why_it_stops": "It challenges a popular surface-level clip and promises the missing implementation detail.",
+    "risk_if_copied": "It can sound arrogant if the creator does not show the actual implementation."
+  },
+  "structure": [
+    {
+      "time_range": "0.0-2.0",
+      "beat": "contrast",
+      "intent": "Name the gap between viral demo and useful build",
+      "visual": "Prototype already working",
+      "caption_role": "Frame the missing detail",
+      "voice_energy": "direct"
+    },
+    {
+      "time_range": "2.0-10.0",
+      "beat": "build path",
+      "intent": "Show the smallest real system that makes it work",
+      "visual": "Architecture sketch, code, local output",
+      "caption_role": "Label each system part",
+      "voice_energy": "teaching, fast"
+    },
+    {
+      "time_range": "10.0-end",
+      "beat": "handoff",
+      "intent": "Give the viewer one reusable mental model",
+      "visual": "Final demo and repo/doc artifact",
+      "caption_role": "Make the takeaway concise",
+      "voice_energy": "calm confidence"
+    }
+  ],
+  "edit": {
+    "cut_density": "Dense but readable; cut on each system part",
+    "caption_density": "Use labels, not full sentences, during technical sections",
+    "sound_design": "Minimal; do not fight the explanation",
+    "transitions": "Zoom into code or UI only when the detail matters",
+    "thumbnail_logic": "Before: viral surface. After: actual build path."
+  },
+  "transferable_decisions": [
+    "Start from the missing practical detail",
+    "Show a running artifact before giving architecture",
+    "Turn complexity into a small sequence of system parts"
+  ],
+  "do_not_copy": [
+    "Do not attack the original creator",
+    "Do not over-explain the whole stack when one detail is the point"
+  ],
+  "adaptation_for_builder_channel": [
+    "Use for AI agent, Codex plugin, MCP, eval harness, or automation breakdowns",
+    "Pair screen recording with one-line architecture captions"
+  ],
+  "notes": "Strong format for developer trust because it trades hype for implementation proof."
+}

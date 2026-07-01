@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reel Review"
+  short_description: "Review builder reel plans before recording or rendering."
+  default_prompt: "Review this builder reel plan for hook, proof, voice, and edit readiness."

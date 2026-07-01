@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Merchantlee99/27_codex_videoedit/schemas/visual_semantics.schema.json",
+  "title": "Visual Semantics",
+  "type": "object",
+  "required": ["version", "provider", "frames"],
+  "properties": {
+    "version": { "type": "string" },
+    "provider": { "type": "string" },
+    "generated_at": { "type": "string" },
+    "frames": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["index", "time", "image", "summary", "proof_tags", "edit_value", "privacy_risk"],
+        "properties": {
+          "index": { "type": "integer", "minimum": 1 },
+          "time": { "type": "number", "minimum": 0 },
+          "image": { "type": "string" },
+          "summary": { "type": "string" },
+          "proof_tags": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "edit_value": { "type": "number", "minimum": 0, "maximum": 1 },
+          "privacy_risk": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    },
+    "notes": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  },
+  "additionalProperties": true
+}

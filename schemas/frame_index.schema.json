@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Merchantlee99/27_codex_videoedit/schemas/frame_index.schema.json",
+  "title": "Frame Index",
+  "type": "object",
+  "required": ["version", "frames"],
+  "properties": {
+    "version": { "type": "string" },
+    "source": { "type": "string" },
+    "generated_at": { "type": "string" },
+    "dry_run": { "type": "boolean" },
+    "frames": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["index", "time", "image", "reason"],
+        "properties": {
+          "index": { "type": "integer", "minimum": 1 },
+          "time": { "type": "number", "minimum": 0 },
+          "image": { "type": "string" },
+          "reason": { "type": "string" },
+          "scene_index": { "type": ["integer", "null"] }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}
